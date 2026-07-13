@@ -1,7 +1,7 @@
 PDF to Audiobook Experiments
 ============================
 
-This repository contains two Jupyter notebooks that explore different approaches for converting academic PDFs into spoken audio using modern text-to-speech (TTS) systems.
+This repository contains two Jupyter notebooks that use TTS AI models for converting academic PDFs into spoken audios. First we use Koroko for locally downloading a mode for free use, then we use OpenAI API.
 
 Workflow:
 1. Load a PDF.
